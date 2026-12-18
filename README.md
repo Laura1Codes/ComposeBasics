@@ -27,9 +27,10 @@ A personal business card displaying my name, job title, and contact details.
 
 I practised creating reusable composables, importing custom Material Symbols, and understanding the difference between `ImageVector` icons and drawable resource IDs (`Int`), using `painterResource()` to load custom icons.
 
-I initially struggled with understanding how modifiers are passed between composables, particularly the difference between extending an existing modifier and creating a new one. To help reinforce my understanding, I used a visual diagram to map out the modifier flow throughout the app.
+<img width="280" alt="Business Card app displaying my name, job title and contact details" src="https://github.com/user-attachments/assets/01e9d8f1-70f9-4c77-92e6-3d1a1a4fb6ca" />
 
 ### Understanding Modifier Flow
 
-<img width="800" alt="Diagram explaining how modifiers are passed and applied throughout the Business Card app" src="https://github.com/user-attachments/assets/5e5a8567-91fd-4ba8-a37b-1eaef9a62ade" />
+I initially struggled with understanding how modifiers are passed between composables, particularly the difference between extending an existing modifier and creating a new one. To reinforce my understanding, I used a visual diagram to map out the modifier flow throughout the app.
 
+<img width="800" alt="Diagram explaining how modifiers are passed and applied throughout the Business Card app" src="https://github.com/user-attachments/assets/5e5a8567-91fd-4ba8-a37b-1eaef9a62ade" />
